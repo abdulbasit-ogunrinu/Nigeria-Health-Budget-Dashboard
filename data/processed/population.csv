@@ -1,0 +1,434 @@
+year,state,population,source,data_status
+2000,Nigeria,126382494.0,World Bank WDI,official
+2001,Nigeria,129862595.0,World Bank WDI,official
+2002,Nigeria,133471989.0,World Bank WDI,official
+2003,Nigeria,137202644.0,World Bank WDI,official
+2004,Nigeria,141057045.0,World Bank WDI,official
+2005,Nigeria,145017253.0,World Bank WDI,official
+2006,Nigeria,149077334.0,World Bank WDI,official
+2007,Nigeria,153267261.0,World Bank WDI,official
+2008,Nigeria,157595014.0,World Bank WDI,official
+2009,Nigeria,162049464.0,World Bank WDI,official
+2010,Nigeria,166642886.0,World Bank WDI,official
+2011,Nigeria,171379598.0,World Bank WDI,official
+2012,Nigeria,176200625.0,World Bank WDI,official
+2013,Nigeria,181049443.0,World Bank WDI,official
+2014,Nigeria,185896915.0,World Bank WDI,official
+2015,Abia,3641562.831203579,World Bank national population x NBS 2022 state shares,derived
+2015,Adamawa,4178121.605849518,World Bank national population x NBS 2022 state shares,derived
+2015,Akwa Ibom,5347995.655487383,World Bank national population x NBS 2022 state shares,derived
+2015,Anambra,5092910.336393412,World Bank national population x NBS 2022 state shares,derived
+2015,Bauchi,6632218.296443235,World Bank national population x NBS 2022 state shares,derived
+2015,Bayelsa,2225399.507957743,World Bank national population x NBS 2022 state shares,derived
+2015,Benue,5400771.928403377,World Bank national population x NBS 2022 state shares,derived
+2015,Borno,5814186.06624533,World Bank national population x NBS 2022 state shares,derived
+2015,Cross River,3676747.013147576,World Bank national population x NBS 2022 state shares,derived
+2015,Delta,4960969.654103427,World Bank national population x NBS 2022 state shares,derived
+2015,Ebonyi,2920287.1013516625,World Bank national population x NBS 2022 state shares,derived
+2015,Edo,3923036.286755547,World Bank national population x NBS 2022 state shares,derived
+2015,Ekiti,3087411.9655856434,World Bank national population x NBS 2022 state shares,derived
+2015,Enugu,4125345.332933524,World Bank national population x NBS 2022 state shares,derived
+2015,FCT,3703135.149605572,World Bank national population x NBS 2022 state shares,derived
+2015,Gombe,3289721.0117636207,World Bank national population x NBS 2022 state shares,derived
+2015,Imo,4820232.926327444,World Bank national population x NBS 2022 state shares,derived
+2015,Jigawa,5963718.839507312,World Bank national population x NBS 2022 state shares,derived
+2015,Kaduna,8057177.665175071,World Bank national population x NBS 2022 state shares,derived
+2015,Kano,13264436.59288647,World Bank national population x NBS 2022 state shares,derived
+2015,Katsina,8180322.3019790575,World Bank national population x NBS 2022 state shares,derived
+2015,Kebbi,4899397.335701435,World Bank national population x NBS 2022 state shares,derived
+2015,Kogi,4063773.0145315314,World Bank national population x NBS 2022 state shares,derived
+2015,Kwara,3122596.1475296393,World Bank national population x NBS 2022 state shares,derived
+2015,Lagos,13537114.002952438,World Bank national population x NBS 2022 state shares,derived
+2015,Nasarawa,2489280.872537713,World Bank national population x NBS 2022 state shares,derived
+2015,Niger,5567896.7926373575,World Bank national population x NBS 2022 state shares,derived
+2015,Nigeria,190671878.0,World Bank WDI,official
+2015,Ogun,5611877.020067352,World Bank national population x NBS 2022 state shares,derived
+2015,Ondo,4529963.425289477,World Bank national population x NBS 2022 state shares,derived
+2015,Osun,4142937.423905522,World Bank national population x NBS 2022 state shares,derived
+2015,Oyo,7019244.29782719,World Bank national population x NBS 2022 state shares,derived
+2015,Plateau,4037384.878073534,World Bank national population x NBS 2022 state shares,derived
+2015,Rivers,6421113.204779258,World Bank national population x NBS 2022 state shares,derived
+2015,Sokoto,5620673.065553351,World Bank national population x NBS 2022 state shares,derived
+2015,Taraba,3078615.920099645,World Bank national population x NBS 2022 state shares,derived
+2015,Yobe,3210556.602389629,World Bank national population x NBS 2022 state shares,derived
+2015,Zamfara,5013745.927019422,World Bank national population x NBS 2022 state shares,derived
+2016,Abia,3732697.873321953,World Bank national population x NBS 2022 state shares,derived
+2016,Adamawa,4282684.758038474,World Bank national population x NBS 2022 state shares,derived
+2016,Akwa Ibom,5481836.490289247,World Bank national population x NBS 2022 state shares,derived
+2016,Anambra,5220367.31558795,World Bank national population x NBS 2022 state shares,derived
+2016,Bauchi,6798198.542233704,World Bank national population x NBS 2022 state shares,derived
+2016,Bayelsa,2281093.1448078607,World Bank national population x NBS 2022 state shares,derived
+2016,Benue,5535933.560917101,World Bank national population x NBS 2022 state shares,derived
+2016,Borno,5959693.947501961,World Bank national population x NBS 2022 state shares,derived
+2016,Cross River,3768762.587073857,World Bank national population x NBS 2022 state shares,derived
+2016,Delta,5085124.639018314,World Bank national population x NBS 2022 state shares,derived
+2016,Ebonyi,2993371.2414079434,World Bank national population x NBS 2022 state shares,derived
+2016,Edo,4021215.5833371775,World Bank national population x NBS 2022 state shares,derived
+2016,Ekiti,3164678.6317294827,World Bank national population x NBS 2022 state shares,derived
+2016,Enugu,4228587.68741062,World Bank national population x NBS 2022 state shares,derived
+2016,FCT,3795811.122387784,World Bank national population x NBS 2022 state shares,derived
+2016,Gombe,3372050.735802925,World Bank national population x NBS 2022 state shares,derived
+2016,Imo,4940865.784010703,World Bank national population x NBS 2022 state shares,derived
+2016,Jigawa,6112968.980947548,World Bank national population x NBS 2022 state shares,derived
+2016,Kaduna,8258819.449185773,World Bank national population x NBS 2022 state shares,derived
+2016,Kano,13596397.084467407,World Bank national population x NBS 2022 state shares,derived
+2016,Katsina,8385045.9473174345,World Bank national population x NBS 2022 state shares,derived
+2016,Kebbi,5022011.3899524845,World Bank national population x NBS 2022 state shares,derived
+2016,Kogi,4165474.438344789,World Bank national population x NBS 2022 state shares,derived
+2016,Kwara,3200743.3454813855,World Bank national population x NBS 2022 state shares,derived
+2016,Lagos,13875898.616044655,World Bank national population x NBS 2022 state shares,derived
+2016,Nasarawa,2551578.497947133,World Bank national population x NBS 2022 state shares,derived
+2016,Niger,5707240.95123864,World Bank national population x NBS 2022 state shares,derived
+2016,Nigeria,195443700.0,World Bank WDI,official
+2016,Ogun,5752321.843428519,World Bank national population x NBS 2022 state shares,derived
+2016,Ondo,4643331.895557503,World Bank national population x NBS 2022 state shares,derived
+2016,Osun,4246620.044286571,World Bank national population x NBS 2022 state shares,derived
+2016,Oyo,7194910.393504635,World Bank national population x NBS 2022 state shares,derived
+2016,Plateau,4138425.9030308616,World Bank national population x NBS 2022 state shares,derived
+2016,Rivers,6581810.259722286,World Bank national population x NBS 2022 state shares,derived
+2016,Sokoto,5761338.021866494,World Bank national population x NBS 2022 state shares,derived
+2016,Taraba,3155662.4532915074,World Bank national population x NBS 2022 state shares,derived
+2016,Yobe,3290905.129861143,World Bank national population x NBS 2022 state shares,derived
+2016,Zamfara,5139221.709646169,World Bank national population x NBS 2022 state shares,derived
+2017,Abia,3824578.8488259437,World Bank national population x NBS 2022 state shares,derived
+2017,Adamawa,4388103.751672279,World Bank national population x NBS 2022 state shares,derived
+2017,Akwa Ibom,5616772.802140517,World Bank national population x NBS 2022 state shares,derived
+2017,Anambra,5348867.520459473,World Bank national population x NBS 2022 state shares,derived
+2017,Bauchi,6965537.323707155,World Bank national population x NBS 2022 state shares,derived
+2017,Bayelsa,2337242.629838077,World Bank national population x NBS 2022 state shares,derived
+2017,Benue,5672201.481109009,World Bank national population x NBS 2022 state shares,derived
+2017,Borno,6106392.79969553,World Bank national population x NBS 2022 state shares,derived
+2017,Cross River,3861531.3014716054,World Bank national population x NBS 2022 state shares,derived
+2017,Delta,5210295.823038243,World Bank national population x NBS 2022 state shares,derived
+2017,Ebonyi,3067053.5695898877,World Bank national population x NBS 2022 state shares,derived
+2017,Edo,4120198.4699912346,World Bank national population x NBS 2022 state shares,derived
+2017,Ekiti,3242577.7196567785,World Bank national population x NBS 2022 state shares,derived
+2017,Enugu,4332675.072703788,World Bank national population x NBS 2022 state shares,derived
+2017,FCT,3889245.6409558514,World Bank national population x NBS 2022 state shares,derived
+2017,Gombe,3455054.322369332,World Bank national population x NBS 2022 state shares,derived
+2017,Imo,5062486.012455598,World Bank national population x NBS 2022 state shares,derived
+2017,Jigawa,6263440.72343959,World Bank national population x NBS 2022 state shares,derived
+2017,Kaduna,8462111.655856438,World Bank national population x NBS 2022 state shares,derived
+2017,Kano,13931074.64741431,World Bank national population x NBS 2022 state shares,derived
+2017,Katsina,8591445.240116253,World Bank national population x NBS 2022 state shares,derived
+2017,Kebbi,5145629.030908336,World Bank national population x NBS 2022 state shares,derived
+2017,Kogi,4268008.28057388,World Bank national population x NBS 2022 state shares,derived
+2017,Kwara,3279530.17230244,World Bank national population x NBS 2022 state shares,derived
+2017,Lagos,14217456.155418184,World Bank national population x NBS 2022 state shares,derived
+2017,Nasarawa,2614386.024680537,World Bank national population x NBS 2022 state shares,derived
+2017,Niger,5847725.6311759,World Bank national population x NBS 2022 state shares,derived
+2017,Nigeria,200254579.0,World Bank WDI,official
+2017,Ogun,5893916.196982977,World Bank national population x NBS 2022 state shares,derived
+2017,Ondo,4757628.278128892,World Bank national population x NBS 2022 state shares,derived
+2017,Osun,4351151.299026618,World Bank national population x NBS 2022 state shares,derived
+2017,Oyo,7372014.302809429,World Bank national population x NBS 2022 state shares,derived
+2017,Plateau,4240293.941089634,World Bank national population x NBS 2022 state shares,derived
+2017,Rivers,6743822.607833186,World Bank national population x NBS 2022 state shares,derived
+2017,Sokoto,5903154.310144393,World Bank national population x NBS 2022 state shares,derived
+2017,Taraba,3233339.606495364,World Bank national population x NBS 2022 state shares,derived
+2017,Yobe,3371911.303916593,World Bank national population x NBS 2022 state shares,derived
+2017,Zamfara,5265724.502006736,World Bank national population x NBS 2022 state shares,derived
+2018,Abia,3914039.976472758,World Bank national population x NBS 2022 state shares,derived
+2018,Adamawa,4490746.349817779,World Bank national population x NBS 2022 state shares,derived
+2018,Akwa Ibom,5748155.327766757,World Bank national population x NBS 2022 state shares,derived
+2018,Anambra,5473983.44535683,World Bank national population x NBS 2022 state shares,derived
+2018,Bauchi,7128468.942658117,World Bank national population x NBS 2022 state shares,derived
+2018,Bayelsa,2391913.3189555747,World Bank national population x NBS 2022 state shares,derived
+2018,Benue,5804880.544817086,World Bank national population x NBS 2022 state shares,derived
+2018,Borno,6249228.078378005,World Bank national population x NBS 2022 state shares,derived
+2018,Cross River,3951856.7878396455,World Bank national population x NBS 2022 state shares,derived
+2018,Delta,5332170.402731005,World Bank national population x NBS 2022 state shares,derived
+2018,Ebonyi,3138795.343451584,World Bank national population x NBS 2022 state shares,derived
+2018,Edo,4216574.4674078515,World Bank national population x NBS 2022 state shares,derived
+2018,Ekiti,3318425.1974442955,World Bank national population x NBS 2022 state shares,derived
+2018,Enugu,4434021.13276745,World Bank national population x NBS 2022 state shares,derived
+2018,FCT,3980219.39636481,World Bank national population x NBS 2022 state shares,derived
+2018,Gombe,3535871.8628038936,World Bank national population x NBS 2022 state shares,derived
+2018,Imo,5180903.157263459,World Bank national population x NBS 2022 state shares,derived
+2018,Jigawa,6409949.526687272,World Bank national population x NBS 2022 state shares,derived
+2018,Kaduna,8660049.803017022,World Bank national population x NBS 2022 state shares,derived
+2018,Kano,14256937.885316234,World Bank national population x NBS 2022 state shares,derived
+2018,Katsina,8792408.642801126,World Bank national population x NBS 2022 state shares,derived
+2018,Kebbi,5265990.982838954,World Bank national population x NBS 2022 state shares,derived
+2018,Kogi,4367841.712875398,World Bank national population x NBS 2022 state shares,derived
+2018,Kwara,3356242.008811182,World Bank national population x NBS 2022 state shares,derived
+2018,Lagos,14550018.173409604,World Bank national population x NBS 2022 state shares,derived
+2018,Nasarawa,2675539.4042072245,World Bank national population x NBS 2022 state shares,derived
+2018,Niger,5984510.398809798,World Bank national population x NBS 2022 state shares,derived
+2018,Nigeria,204938755.0,World Bank WDI,official
+2018,Ogun,6031781.413018406,World Bank national population x NBS 2022 state shares,derived
+2018,Ondo,4868914.463486645,World Bank national population x NBS 2022 state shares,derived
+2018,Osun,4452929.538450893,World Bank national population x NBS 2022 state shares,derived
+2018,Oyo,7544453.8676938685,World Bank national population x NBS 2022 state shares,derived
+2018,Plateau,4339479.1043502325,World Bank national population x NBS 2022 state shares,derived
+2018,Rivers,6901568.074456797,World Bank national population x NBS 2022 state shares,derived
+2018,Sokoto,6041235.615860128,World Bank national population x NBS 2022 state shares,derived
+2018,Taraba,3308970.9946025745,World Bank national population x NBS 2022 state shares,derived
+2018,Yobe,3450784.0372283985,World Bank national population x NBS 2022 state shares,derived
+2018,Zamfara,5388895.619781335,World Bank national population x NBS 2022 state shares,derived
+2019,Abia,4000879.059556211,World Bank national population x NBS 2022 state shares,derived
+2019,Adamawa,4590380.563500484,World Bank national population x NBS 2022 state shares,derived
+2019,Akwa Ibom,5875687.12128062,World Bank national population x NBS 2022 state shares,derived
+2019,Anambra,5595432.307930064,World Bank national population x NBS 2022 state shares,derived
+2019,Bauchi,7286625.147114453,World Bank national population x NBS 2022 state shares,derived
+2019,Bayelsa,2444981.6475065737,World Bank national population x NBS 2022 state shares,derived
+2019,Benue,5933670.875766941,World Bank national population x NBS 2022 state shares,derived
+2019,Borno,6387876.952576464,World Bank national population x NBS 2022 state shares,derived
+2019,Cross River,4039534.895880426,World Bank national population x NBS 2022 state shares,derived
+2019,Delta,5450472.921714259,World Bank national population x NBS 2022 state shares,derived
+2019,Ebonyi,3208434.4149098117,World Bank national population x NBS 2022 state shares,derived
+2019,Edo,4310125.750149928,World Bank national population x NBS 2022 state shares,derived
+2019,Ekiti,3392049.6374498312,World Bank national population x NBS 2022 state shares,derived
+2019,Enugu,4532396.809014163,World Bank national population x NBS 2022 state shares,derived
+2019,FCT,4068526.7731235866,World Bank national population x NBS 2022 state shares,derived
+2019,Gombe,3614320.6963140657,World Bank national population x NBS 2022 state shares,derived
+2019,Imo,5295849.576417401,World Bank national population x NBS 2022 state shares,derived
+2019,Jigawa,6552164.256954376,World Bank national population x NBS 2022 state shares,derived
+2019,Kaduna,8852186.518245146,World Bank national population x NBS 2022 state shares,derived
+2019,Kano,14573250.294228906,World Bank national population x NBS 2022 state shares,derived
+2019,Katsina,8987481.945379896,World Bank national population x NBS 2022 state shares,derived
+2019,Kebbi,5382825.208146884,World Bank national population x NBS 2022 state shares,derived
+2019,Kogi,4464749.095446787,World Bank national population x NBS 2022 state shares,derived
+2019,Kwara,3430705.4737740457,World Bank national population x NBS 2022 state shares,derived
+2019,Lagos,14872833.025741568,World Bank national population x NBS 2022 state shares,derived
+2019,Nasarawa,2734900.4199381834,World Bank national population x NBS 2022 state shares,derived
+2019,Niger,6117286.09830696,World Bank national population x NBS 2022 state shares,derived
+2019,Nigeria,209485641.0,World Bank WDI,official
+2019,Ogun,6165605.893712229,World Bank national population x NBS 2022 state shares,derived
+2019,Ondo,4976938.926742631,World Bank national population x NBS 2022 state shares,derived
+2019,Osun,4551724.7271762695,World Bank national population x NBS 2022 state shares,derived
+2019,Oyo,7711839.3466808135,World Bank national population x NBS 2022 state shares,derived
+2019,Plateau,4435757.218203626,World Bank national population x NBS 2022 state shares,derived
+2019,Rivers,7054690.129169164,World Bank national population x NBS 2022 state shares,derived
+2019,Sokoto,6175269.852793283,World Bank national population x NBS 2022 state shares,derived
+2019,Taraba,3382385.678368778,World Bank national population x NBS 2022 state shares,derived
+2019,Yobe,3527345.064584582,World Bank national population x NBS 2022 state shares,derived
+2019,Zamfara,5508456.676200581,World Bank national population x NBS 2022 state shares,derived
+2020,Abia,4087023.9855146,World Bank national population x NBS 2022 state shares,derived
+2020,Adamawa,4689218.340868201,World Bank national population x NBS 2022 state shares,derived
+2020,Akwa Ibom,6002199.476311298,World Bank national population x NBS 2022 state shares,derived
+2020,Anambra,5715910.356553028,World Bank national population x NBS 2022 state shares,derived
+2020,Bauchi,7443517.113714998,World Bank national population x NBS 2022 state shares,derived
+2020,Bayelsa,2497625.768925589,World Bank national population x NBS 2022 state shares,derived
+2020,Benue,6061431.707985422,World Bank national population x NBS 2022 state shares,derived
+2020,Borno,6525417.522766066,World Bank national population x NBS 2022 state shares,derived
+2020,Cross River,4126512.139964017,World Bank national population x NBS 2022 state shares,derived
+2020,Delta,5567829.777367717,World Bank national population x NBS 2022 state shares,derived
+2020,Ebonyi,3277516.8193015633,World Bank national population x NBS 2022 state shares,derived
+2020,Edo,4402929.221109932,World Bank national population x NBS 2022 state shares,derived
+2020,Ekiti,3465085.5529362913,World Bank national population x NBS 2022 state shares,derived
+2020,Enugu,4629986.109194077,World Bank national population x NBS 2022 state shares,derived
+2020,FCT,4156128.255801079,World Bank national population x NBS 2022 state shares,derived
+2020,Gombe,3692142.4410204366,World Bank national population x NBS 2022 state shares,derived
+2020,Imo,5409877.159570051,World Bank national population x NBS 2022 state shares,derived
+2020,Jigawa,6693242.179176085,World Bank national population x NBS 2022 state shares,derived
+2020,Kaduna,9042787.368916363,World Bank national population x NBS 2022 state shares,derived
+2020,Kano,14887034.227429995,World Bank national population x NBS 2022 state shares,derived
+2020,Katsina,9180995.90948932,World Bank national population x NBS 2022 state shares,derived
+2020,Kebbi,5498725.507081239,World Bank national population x NBS 2022 state shares,derived
+2020,Kogi,4560881.838907598,World Bank national population x NBS 2022 state shares,derived
+2020,Kwara,3504573.7073857076,World Bank national population x NBS 2022 state shares,derived
+2020,Lagos,15193067.424412971,World Bank national population x NBS 2022 state shares,derived
+2020,Nasarawa,2793786.9272962124,World Bank national population x NBS 2022 state shares,derived
+2020,Niger,6249000.44162015,World Bank national population x NBS 2022 state shares,derived
+2020,Nigeria,213996181.0,World Bank WDI,official
+2020,Ogun,6298360.6346819205,World Bank national population x NBS 2022 state shares,derived
+2020,Ondo,5084099.885362366,World Bank national population x NBS 2022 state shares,derived
+2020,Osun,4649730.186418785,World Bank national population x NBS 2022 state shares,derived
+2020,Oyo,7877886.812658578,World Bank national population x NBS 2022 state shares,derived
+2020,Plateau,4531265.723070535,World Bank national population x NBS 2022 state shares,derived
+2020,Rivers,7206588.187018498,World Bank national population x NBS 2022 state shares,derived
+2020,Sokoto,6308232.673294275,World Bank national population x NBS 2022 state shares,derived
+2020,Taraba,3455213.514323938,World Bank national population x NBS 2022 state shares,derived
+2020,Yobe,3603294.093509249,World Bank national population x NBS 2022 state shares,derived
+2020,Zamfara,5627062.009041841,World Bank national population x NBS 2022 state shares,derived
+2021,Abia,4173599.871015361,World Bank national population x NBS 2022 state shares,derived
+2021,Adamawa,4788550.57664806,World Bank national population x NBS 2022 state shares,derived
+2021,Akwa Ibom,6129344.738109517,World Bank national population x NBS 2022 state shares,derived
+2021,Anambra,5836991.123956267,World Bank national population x NBS 2022 state shares,derived
+2021,Bauchi,7601193.967984499,World Bank national population x NBS 2022 state shares,derived
+2021,Bayelsa,2550533.2545093875,World Bank national population x NBS 2022 state shares,derived
+2021,Benue,6189831.692761913,World Bank national population x NBS 2022 state shares,derived
+2021,Borno,6663646.170872353,World Bank national population x NBS 2022 state shares,derived
+2021,Cross River,4213924.507450293,World Bank national population x NBS 2022 state shares,derived
+2021,Delta,5685773.737325275,World Bank national population x NBS 2022 state shares,derived
+2021,Ebonyi,3346944.8240992753,World Bank national population x NBS 2022 state shares,derived
+2021,Edo,4496196.96249481,World Bank national population x NBS 2022 state shares,derived
+2021,Ekiti,3538486.8471651976,World Bank national population x NBS 2022 state shares,derived
+2021,Enugu,4728063.621995664,World Bank national population x NBS 2022 state shares,derived
+2021,FCT,4244167.98477649,World Bank national population x NBS 2022 state shares,derived
+2021,Gombe,3770353.5066660517,World Bank national population x NBS 2022 state shares,derived
+2021,Imo,5524475.191585552,World Bank national population x NBS 2022 state shares,derived
+2021,Jigawa,6835025.87572081,World Bank national population x NBS 2022 state shares,derived
+2021,Kaduna,9234341.743599206,World Bank national population x NBS 2022 state shares,derived
+2021,Kano,15202387.935968999,World Bank national population x NBS 2022 state shares,derived
+2021,Katsina,9375477.971121466,World Bank national population x NBS 2022 state shares,derived
+2021,Kebbi,5615205.623564146,World Bank national population x NBS 2022 state shares,derived
+2021,Kogi,4657495.508234534,World Bank national population x NBS 2022 state shares,derived
+2021,Kwara,3578811.4836001284,World Bank national population x NBS 2022 state shares,derived
+2021,Lagos,15514903.868339714,World Bank national population x NBS 2022 state shares,derived
+2021,Nasarawa,2852968.0277713705,World Bank national population x NBS 2022 state shares,derived
+2021,Niger,6381373.715827836,World Bank national population x NBS 2022 state shares,derived
+2021,Nigeria,218529286.0,World Bank WDI,official
+2021,Ogun,6431779.511371499,World Bank national population x NBS 2022 state shares,derived
+2021,Ondo,5191796.9409973705,World Bank national population x NBS 2022 state shares,derived
+2021,Osun,4748225.940213129,World Bank national population x NBS 2022 state shares,derived
+2021,Oyo,8044764.968768741,World Bank national population x NBS 2022 state shares,derived
+2021,Plateau,4627252.030908336,World Bank national population x NBS 2022 state shares,derived
+2021,Rivers,7359246.1493749125,World Bank national population x NBS 2022 state shares,derived
+2021,Sokoto,6441860.670480232,World Bank national population x NBS 2022 state shares,derived
+2021,Taraba,3528405.6880564657,World Bank national population x NBS 2022 state shares,derived
+2021,Yobe,3679623.0746874562,World Bank national population x NBS 2022 state shares,derived
+2021,Zamfara,5746260.691977672,World Bank national population x NBS 2022 state shares,derived
+2022,Abia,4261866.076671125,World Bank national population x NBS 2022 state shares,derived
+2022,Adamawa,4889822.189417355,World Bank national population x NBS 2022 state shares,derived
+2022,Akwa Ibom,6258972.402454214,World Bank national population x NBS 2022 state shares,derived
+2022,Anambra,5960435.889837154,World Bank national population x NBS 2022 state shares,derived
+2022,Bauchi,7761949.328043548,World Bank national population x NBS 2022 state shares,derived
+2022,Bayelsa,2604473.7135212435,World Bank national population x NBS 2022 state shares,derived
+2022,Benue,6320738.577478433,World Bank national population x NBS 2022 state shares,derived
+2022,Borno,6804573.6151681505,World Bank national population x NBS 2022 state shares,derived
+2022,Cross River,4303043.526687272,World Bank national population x NBS 2022 state shares,derived
+2022,Delta,5806020.452276606,World Bank national population x NBS 2022 state shares,derived
+2022,Ebonyi,3417728.3513401295,World Bank national population x NBS 2022 state shares,derived
+2022,Edo,4591285.676800295,World Bank national population x NBS 2022 state shares,derived
+2022,Ekiti,3613321.238916824,World Bank national population x NBS 2022 state shares,derived
+2022,Enugu,4828056.014393136,World Bank national population x NBS 2022 state shares,derived
+2022,FCT,4333926.614199381,World Bank national population x NBS 2022 state shares,derived
+2022,Gombe,3850091.5765096648,World Bank national population x NBS 2022 state shares,derived
+2022,Imo,5641310.652212022,World Bank national population x NBS 2022 state shares,derived
+2022,Jigawa,6979577.777736772,World Bank national population x NBS 2022 state shares,derived
+2022,Kaduna,9429636.053697467,World Bank national population x NBS 2022 state shares,derived
+2022,Kano,15523898.656087097,World Bank national population x NBS 2022 state shares,derived
+2022,Katsina,9573757.12875398,World Bank national population x NBS 2022 state shares,derived
+2022,Kebbi,5733959.914748351,World Bank national population x NBS 2022 state shares,derived
+2022,Kogi,4755995.47686488,World Bank national population x NBS 2022 state shares,derived
+2022,Kwara,3654498.6889329697,World Bank national population x NBS 2022 state shares,derived
+2022,Lagos,15843023.893712228,World Bank national population x NBS 2022 state shares,derived
+2022,Nasarawa,2913304.5886423397,World Bank national population x NBS 2022 state shares,derived
+2022,Niger,6516331.465055127,World Bank national population x NBS 2022 state shares,derived
+2022,Nigeria,223150896.0,World Bank WDI,official
+2022,Ogun,6567803.277575309,World Bank national population x NBS 2022 state shares,derived
+2022,Ondo,5301596.689578816,World Bank national population x NBS 2022 state shares,derived
+2022,Osun,4848644.739401208,World Bank national population x NBS 2022 state shares,derived
+2022,Oyo,8214901.2782211555,World Bank national population x NBS 2022 state shares,derived
+2022,Plateau,4725112.38935277,World Bank national population x NBS 2022 state shares,derived
+2022,Rivers,7514884.627946671,World Bank national population x NBS 2022 state shares,derived
+2022,Sokoto,6578097.6400793465,World Bank national population x NBS 2022 state shares,derived
+2022,Taraba,3603026.876412788,World Bank national population x NBS 2022 state shares,derived
+2022,Yobe,3757442.3139733355,World Bank national population x NBS 2022 state shares,derived
+2022,Zamfara,5867786.627300826,World Bank national population x NBS 2022 state shares,derived
+2023,Abia,4352241.510817917,World Bank national population x NBS 2022 state shares,derived
+2023,Adamawa,4993513.810721041,World Bank national population x NBS 2022 state shares,derived
+2023,Akwa Ibom,6391697.677722932,World Bank national population x NBS 2022 state shares,derived
+2023,Anambra,6086830.5187525945,World Bank national population x NBS 2022 state shares,derived
+2023,Bauchi,7926546.133228768,World Bank national population x NBS 2022 state shares,derived
+2023,Bayelsa,2659703.1454998385,World Bank national population x NBS 2022 state shares,derived
+2023,Benue,6454773.641647829,World Bank national population x NBS 2022 state shares,derived
+2023,Borno,6948868.692392859,World Bank national population x NBS 2022 state shares,derived
+2023,Cross River,4394292.153434516,World Bank national population x NBS 2022 state shares,derived
+2023,Delta,5929140.608940351,World Bank national population x NBS 2022 state shares,derived
+2023,Ebonyi,3490203.3371776533,World Bank national population x NBS 2022 state shares,derived
+2023,Edo,4688646.651750703,World Bank national population x NBS 2022 state shares,derived
+2023,Ekiti,3689943.889606495,World Bank national population x NBS 2022 state shares,derived
+2023,Enugu,4930437.846796144,World Bank national population x NBS 2022 state shares,derived
+2023,FCT,4425830.135396964,World Bank national population x NBS 2022 state shares,derived
+2023,Gombe,3931735.0846519354,World Bank national population x NBS 2022 state shares,derived
+2023,Imo,5760938.038473959,World Bank national population x NBS 2022 state shares,derived
+2023,Jigawa,7127583.923513401,World Bank national population x NBS 2022 state shares,derived
+2023,Kaduna,9629597.159200996,World Bank national population x NBS 2022 state shares,derived
+2023,Kano,15853092.266457535,World Bank national population x NBS 2022 state shares,derived
+2023,Katsina,9776774.408359092,World Bank national population x NBS 2022 state shares,derived
+2023,Kebbi,5855551.984361305,World Bank national population x NBS 2022 state shares,derived
+2023,Kogi,4856849.222217097,World Bank national population x NBS 2022 state shares,derived
+2023,Kwara,3731994.532223093,World Bank national population x NBS 2022 state shares,derived
+2023,Lagos,16178984.74673617,World Bank national population x NBS 2022 state shares,derived
+2023,Nasarawa,2975082.9651243254,World Bank national population x NBS 2022 state shares,derived
+2023,Niger,6654514.19407667,World Bank national population x NBS 2022 state shares,derived
+2023,Nigeria,227882945.0,World Bank WDI,official
+2023,Ogun,6707077.497347418,World Bank national population x NBS 2022 state shares,derived
+2023,Ondo,5414020.236887024,World Bank national population x NBS 2022 state shares,derived
+2023,Osun,4951463.168104443,World Bank national population x NBS 2022 state shares,derived
+2023,Oyo,8389103.202011349,World Bank national population x NBS 2022 state shares,derived
+2023,Plateau,4825311.240254647,World Bank national population x NBS 2022 state shares,derived
+2023,Rivers,7674242.277529177,World Bank national population x NBS 2022 state shares,derived
+2023,Sokoto,6717590.158001568,World Bank national population x NBS 2022 state shares,derived
+2023,Taraba,3679431.228952346,World Bank national population x NBS 2022 state shares,derived
+2023,Yobe,3837121.1387645886,World Bank national population x NBS 2022 state shares,derived
+2023,Zamfara,5992216.572865249,World Bank national population x NBS 2022 state shares,derived
+2024,Abia,4443848.498039396,World Bank national population x NBS 2022 state shares,derived
+2024,Adamawa,5098618.445818149,World Bank national population x NBS 2022 state shares,derived
+2024,Akwa Ibom,6526231.6106472295,World Bank national population x NBS 2022 state shares,derived
+2024,Anambra,6214947.537113069,World Bank national population x NBS 2022 state shares,derived
+2024,Bauchi,8093385.911888177,World Bank national population x NBS 2022 state shares,derived
+2024,Bayelsa,2715685.1932462975,World Bank national population x NBS 2022 state shares,derived
+2024,Benue,6590635.21206809,World Bank national population x NBS 2022 state shares,derived
+2024,Borno,7095130.089864834,World Bank national population x NBS 2022 state shares,derived
+2024,Cross River,4486784.232319971,World Bank national population x NBS 2022 state shares,derived
+2024,Delta,6053938.533560917,World Bank national population x NBS 2022 state shares,derived
+2024,Ebonyi,3563665.945287632,World Bank national population x NBS 2022 state shares,derived
+2024,Edo,4787334.372283988,World Bank national population x NBS 2022 state shares,derived
+2024,Ekiti,3767610.6831203573,World Bank national population x NBS 2022 state shares,derived
+2024,Enugu,5034214.844397288,World Bank national population x NBS 2022 state shares,derived
+2024,FCT,4518986.0330304,World Bank national population x NBS 2022 state shares,derived
+2024,Gombe,4014491.155233658,World Bank national population x NBS 2022 state shares,derived
+2024,Imo,5882195.596438622,World Bank national population x NBS 2022 state shares,derived
+2024,Jigawa,7277606.960557273,World Bank national population x NBS 2022 state shares,derived
+2024,Kaduna,9832283.150251418,World Bank national population x NBS 2022 state shares,derived
+2024,Kano,16186771.823776353,World Bank national population x NBS 2022 state shares,derived
+2024,Katsina,9982558.220233427,World Bank national population x NBS 2022 state shares,derived
+2024,Kebbi,5978800.998569913,World Bank national population x NBS 2022 state shares,derived
+2024,Kogi,4959077.309406283,World Bank national population x NBS 2022 state shares,derived
+2024,Kwara,3810546.4174009315,World Bank national population x NBS 2022 state shares,derived
+2024,Lagos,16519523.7644508,World Bank national population x NBS 2022 state shares,derived
+2024,Nasarawa,3037703.200350602,World Bank national population x NBS 2022 state shares,derived
+2024,Niger,6794579.949900816,World Bank national population x NBS 2022 state shares,derived
+2024,Nigeria,232679478.0,World Bank WDI,official
+2024,Ogun,6848249.617751533,World Bank national population x NBS 2022 state shares,derived
+2024,Ondo,5527975.788623887,World Bank national population x NBS 2022 state shares,derived
+2024,Osun,5055682.711537574,World Bank national population x NBS 2022 state shares,derived
+2024,Oyo,8565678.98897449,World Bank national population x NBS 2022 state shares,derived
+2024,Plateau,4926875.508695852,World Bank national population x NBS 2022 state shares,derived
+2024,Rivers,7835771.506204733,World Bank national population x NBS 2022 state shares,derived
+2024,Sokoto,6858983.551321677,World Bank national population x NBS 2022 state shares,derived
+2024,Taraba,3756876.7495502145,World Bank national population x NBS 2022 state shares,derived
+2024,Yobe,3917885.7531023663,World Bank national population x NBS 2022 state shares,derived
+2024,Zamfara,6118342.1349817775,World Bank national population x NBS 2022 state shares,derived
+2025,Abia,4536444.238040319,World Bank national population x NBS 2022 state shares,derived
+2025,Adamawa,5204857.519490704,World Bank national population x NBS 2022 state shares,derived
+2025,Akwa Ibom,6662217.624948102,World Bank national population x NBS 2022 state shares,derived
+2025,Anambra,6344447.376389721,World Bank national population x NBS 2022 state shares,derived
+2025,Bauchi,8262026.462517876,World Bank national population x NBS 2022 state shares,derived
+2025,Bayelsa,2772271.478802417,World Bank national population x NBS 2022 state shares,derived
+2025,Benue,6727963.193615352,World Bank national population x NBS 2022 state shares,derived
+2025,Borno,7242970.148175485,World Bank national population x NBS 2022 state shares,derived
+2025,Cross River,4580274.61715182,World Bank national population x NBS 2022 state shares,derived
+2025,Delta,6180083.454721594,World Bank national population x NBS 2022 state shares,derived
+2025,Ebonyi,3637921.466254555,World Bank national population x NBS 2022 state shares,derived
+2025,Edo,4887087.270932324,World Bank national population x NBS 2022 state shares,derived
+2025,Ekiti,3846115.7670341833,World Bank national population x NBS 2022 state shares,derived
+2025,Enugu,5139111.950823454,World Bank national population x NBS 2022 state shares,derived
+2025,FCT,4613147.401485445,World Bank national population x NBS 2022 state shares,derived
+2025,Gombe,4098140.4469253127,World Bank national population x NBS 2022 state shares,derived
+2025,Imo,6004761.9382755915,World Bank national population x NBS 2022 state shares,derived
+2025,Jigawa,7429249.259399363,World Bank national population x NBS 2022 state shares,derived
+2025,Kaduna,10037156.816533653,World Bank national population x NBS 2022 state shares,derived
+2025,Kano,16524052.925035752,World Bank national population x NBS 2022 state shares,derived
+2025,Katsina,10190563.143423907,World Bank national population x NBS 2022 state shares,derived
+2025,Kebbi,6103380.291276468,World Bank national population x NBS 2022 state shares,derived
+2025,Kogi,5062408.787378327,World Bank national population x NBS 2022 state shares,derived
+2025,Kwara,3889946.1461456837,World Bank national population x NBS 2022 state shares,derived
+2025,Lagos,16863738.36314988,World Bank national population x NBS 2022 state shares,derived
+2025,Nasarawa,3100999.322138672,World Bank national population x NBS 2022 state shares,derived
+2025,Niger,6936157.49439498,World Bank national population x NBS 2022 state shares,derived
+2025,Nigeria,237527782.0,World Bank WDI,official
+2025,Ogun,6990945.468284356,World Bank national population x NBS 2022 state shares,derived
+2025,Ondo,5643161.310605711,World Bank national population x NBS 2022 state shares,derived
+2025,Osun,5161027.1403792035,World Bank national population x NBS 2022 state shares,derived
+2025,Oyo,8744160.632744383,World Bank national population x NBS 2022 state shares,derived
+2025,Plateau,5029536.003044701,World Bank national population x NBS 2022 state shares,derived
+2025,Rivers,7999044.187848872,World Bank national population x NBS 2022 state shares,derived
+2025,Sokoto,7001903.063062232,World Bank national population x NBS 2022 state shares,derived
+2025,Taraba,3835158.1722563086,World Bank national population x NBS 2022 state shares,derived
+2025,Yobe,3999522.093924436,World Bank national population x NBS 2022 state shares,derived
+2025,Zamfara,6245829.023388845,World Bank national population x NBS 2022 state shares,derived

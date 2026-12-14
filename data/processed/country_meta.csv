@@ -1,0 +1,47 @@
+iso3,country,region,is_benchmark_peer
+DZA,Algeria,North,True
+AGO,Angola,Southern,True
+BEN,Benin,West,True
+BWA,Botswana,Southern,True
+BFA,Burkina Faso,West,True
+BDI,Burundi,East,True
+CPV,Cabo Verde,West,True
+CMR,Cameroon,Central,True
+TCD,Chad,Central,True
+CIV,Côte d'Ivoire,West,True
+COD,DR Congo,Central,True
+EGY,Egypt,North,True
+SWZ,Eswatini,Southern,True
+ETH,Ethiopia,East,True
+GAB,Gabon,Central,True
+GMB,Gambia,West,True
+GHA,Ghana,West,True
+GIN,Guinea,West,True
+KEN,Kenya,East,True
+LSO,Lesotho,Southern,True
+LBR,Liberia,West,True
+LBY,Libya,North,True
+MDG,Madagascar,Southern,True
+MWI,Malawi,Southern,True
+MLI,Mali,West,True
+MRT,Mauritania,West,True
+MUS,Mauritius,Southern,True
+MAR,Morocco,North,True
+MOZ,Mozambique,Southern,True
+NAM,Namibia,Southern,True
+NER,Niger,West,True
+NGA,Nigeria,West,False
+RWA,Rwanda,East,True
+SEN,Senegal,West,True
+SYC,Seychelles,Southern,True
+SLE,Sierra Leone,West,True
+ZAF,South Africa,Southern,True
+SSD,South Sudan,East,True
+SDN,Sudan,North,True
+STP,São Tomé and Príncipe,Central,True
+TZA,Tanzania,East,True
+TGO,Togo,West,True
+TUN,Tunisia,North,True
+UGA,Uganda,East,True
+ZMB,Zambia,Southern,True
+ZWE,Zimbabwe,Southern,True
