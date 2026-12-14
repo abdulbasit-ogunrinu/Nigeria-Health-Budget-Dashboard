@@ -9,7 +9,9 @@ A multi-page [Streamlit](https://streamlit.io) dashboard on public health financ
 ![Data](https://img.shields.io/badge/data%20release-v1.0-C8922A)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 
-> **Live demo:** _Add your deployed Streamlit Community Cloud URL here after following [Deployment](#deployment)._
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://nigeria-health-budget-dashboard.streamlit.app/)
+
+> **Live demo:** **[nigeria-health-budget-dashboard.streamlit.app](https://nigeria-health-budget-dashboard.streamlit.app/)**
 >
 > **Data release:** v1.0 · December 2026
 
@@ -369,7 +371,7 @@ The same integrity checks are surfaced to users on the **Data and methodology** 
 3. Choose **New app**, select the repository and branch, and set the main file to `app.py`.
 4. Deploy. Dependencies install automatically from `requirements.txt`.
 
-No secrets or environment variables are needed: the processed data is bundled, so there are no API calls to configure. The only external request is the Montserrat webfont, which degrades gracefully to a system font if unavailable. After deploying, replace the placeholder at the top of this README with the public URL.
+No secrets or environment variables are needed: the processed data is bundled, so there are no API calls to configure. The only external request is the Montserrat webfont, which degrades gracefully to a system font if unavailable. The live app is at **<https://nigeria-health-budget-dashboard.streamlit.app/>**; after re-deploying under a different subdomain, update the link at the top of this README.
 
 ### Docker (optional)
 
