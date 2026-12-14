@@ -314,51 +314,116 @@ def composition(df: pd.DataFrame, height: int = 350) -> go.Figure:
     return fig
 
 
+MAP_SCALE = ["#DCEDE3", "#A8D5BE", "#6FBC98", "#2E9E78", "#0B6E4F"]
+
+
+def _state_rings(geojson: dict) -> dict[str, list[list[list[float]]]]:
+    """Exterior rings per state, keyed by state name."""
+    shapes: dict[str, list[list[list[float]]]] = {}
+    for feature in geojson.get("features", []):
+        props = feature.get("properties") or {}
+        name = props.get("state") or props.get("shapeName")
+        geometry = feature.get("geometry") or {}
+        if not name or not geometry:
+            continue
+        if geometry.get("type") == "Polygon":
+            polygons = [geometry.get("coordinates", [])]
+        else:
+            polygons = geometry.get("coordinates", [])
+        rings = [polygon[0] for polygon in polygons if polygon]
+        if rings:
+            shapes[name] = rings
+    return shapes
+
+
 def state_choropleth(df: pd.DataFrame, geojson: dict, height: int = 500) -> go.Figure:
-    fig = px.choropleth(
-        df,
-        geojson=geojson,
-        locations="state",
-        featureidkey="properties.state",
-        color="per_capita",
-        color_continuous_scale=["#F1F6F1", "#C9E3D3", "#7FC0A0", "#2E9E78", "#0B6E4F"],
-        hover_name="state",
-        hover_data={
-            "per_capita": ":,.0f",
-            "approved_budget": ":,.0f",
-            "actual_expenditure": ":,.0f",
-            "execution_rate": ":.1f",
-            "population": ":,.0f",
-            "state": False,
-        },
-        labels={
-            "per_capita": "Spent per person (₦)",
-            "approved_budget": "Approved (₦)",
-            "actual_expenditure": "Spent (₦)",
-            "execution_rate": "Execution (%)",
-            "population": "Population",
-        },
+    """State-level per-capita map.
+
+    Drawn as filled polygons on a plain axis rather than `px.choropleth`: current
+    Plotly releases mis-project custom GeoJSON in the `geo` subplot (the map is
+    rendered at world scale inside a frame rectangle), so the projection is done
+    here explicitly instead. This also keeps the colour scale readable, since
+    Lagos is several times the median and would otherwise flatten the ramp.
+    """
+    shapes = _state_rings(geojson)
+    rows = {str(row["state"]): row for row in df.to_dict("records")}
+    values = df["per_capita"].astype(float)
+    low = float(values.quantile(0.05))
+    high = float(values.quantile(0.95))
+    span = max(high - low, 1.0)
+
+    fig = go.Figure()
+    for state, rings in shapes.items():
+        row = rows.get(state)
+        if row is None:
+            continue
+        per_capita = float(row["per_capita"])
+        stop = min(max((per_capita - low) / span, 0.0), 1.0)
+        fill = px.colors.sample_colorscale(MAP_SCALE, [stop])[0]
+        tip = (
+            f"<b>{state}</b><br>"
+            f"Spent per person: ₦{per_capita:,.0f}<br>"
+            f"Approved: ₦{float(row['approved_budget']):,.0f}<br>"
+            f"Spent: ₦{float(row['actual_expenditure']):,.0f}<br>"
+            f"Execution: {float(row['execution_rate']):.1f}%<br>"
+            f"Population: {float(row['population']):,.0f}"
+        )
+        for ring in rings:
+            lons = [point[0] for point in ring]
+            lats = [point[1] for point in ring]
+            fig.add_trace(
+                go.Scatter(
+                    x=lons + [lons[0]],
+                    y=lats + [lats[0]],
+                    fill="toself",
+                    mode="lines",
+                    line=dict(color="#FFFFFF", width=0.8),
+                    fillcolor=fill,
+                    name=state,
+                    text=tip,
+                    hovertemplate="%{text}<extra></extra>",
+                    hoveron="fills",
+                    showlegend=False,
+                )
+            )
+
+    fig.add_trace(
+        go.Scatter(
+            x=[None],
+            y=[None],
+            mode="markers",
+            marker=dict(
+                colorscale=MAP_SCALE,
+                cmin=low,
+                cmax=high,
+                color=[low],
+                size=0,
+                showscale=True,
+                colorbar=dict(
+                    title=dict(text="₦ / person", font=dict(size=11)),
+                    thickness=10,
+                    len=0.62,
+                    tickformat=",.0f",
+                    outlinewidth=0,
+                    x=1.0,
+                    xpad=10,
+                ),
+            ),
+            hoverinfo="skip",
+            showlegend=False,
+        )
     )
-    fig.update_geos(
-        fitbounds="locations",
-        visible=False,
-        bgcolor="rgba(0,0,0,0)",
-        lakecolor="rgba(0,0,0,0)",
-    )
+
     fig.update_layout(
         height=height,
         margin=dict(l=0, r=0, t=0, b=0),
         paper_bgcolor="rgba(0,0,0,0)",
+        plot_bgcolor="rgba(0,0,0,0)",
         font=dict(family="Montserrat, sans-serif", size=11),
-        coloraxis_colorbar=dict(
-            title=dict(text="₦ / person", font=dict(size=11)),
-            thickness=10,
-            len=0.62,
-            tickformat=",.0f",
-            outlinewidth=0,
-        ),
+        hoverlabel=dict(font=dict(family="Montserrat, sans-serif", size=11), namelength=0),
     )
-    fig.update_traces(marker_line_width=0.6, marker_line_color="#FFFFFF")
+    fig.update_xaxes(visible=False, fixedrange=True)
+    fig.update_yaxes(visible=False, fixedrange=True, scaleanchor="x", scaleratio=1)
     return fig
 
 

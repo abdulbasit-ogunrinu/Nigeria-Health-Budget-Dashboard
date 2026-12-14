@@ -77,7 +77,9 @@ def render() -> None:
     with tab_map:
         ui.section(
             f"Health spending per person · {year}",
-            "Actual state health expenditure divided by state population. Darker means more spending per resident.",
+            "Actual state health expenditure divided by state population. Darker means more spending per "
+            "resident; the colour scale is clipped at the 5th–95th percentile so outliers such as Lagos do not "
+            "flatten the ramp. Hover a state for exact values.",
         )
         ui.plot(charts.state_choropleth(latest_states, data.load_geojson(), height=500))
         ui.source_note(
