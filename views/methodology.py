@@ -11,7 +11,7 @@ from src import config, data, ui
 SOURCES = [
     {
         "Source": "BudgIT",
-        "Series": "Federal and state health allocations; MDA and programme budgets; budget performance",
+        "Series": "Federal and state health allocations; MDA and programme budgets",
         "Coverage": "2015–2025",
         "Use in dashboard": "Federal health envelope anchors; MDA/programme structure; state benchmarks",
         "Link": "https://budgit.org/",
@@ -73,13 +73,14 @@ def render() -> None:
 
     ui.section("Sources", "Primary sources recommended for a production release.")
     st.dataframe(
-        pd.DataFrame(SOURCES).drop(columns=["Link"]),
+        pd.DataFrame(SOURCES)[["Source", "Series", "Coverage"]],
         width="stretch",
         hide_index=True,
     )
     st.markdown(
         "\n".join(
-            f"- **{s['Source']}** — [{s['Link']}]({s['Link']})" for s in SOURCES
+            f"- **{s['Source']}** - [{s['Link']}]({s['Link']}) · {s['Use in dashboard']}"
+            for s in SOURCES
         )
     )
 
