@@ -6,6 +6,7 @@ A multi-page [Streamlit](https://streamlit.io) dashboard on public health financ
 ![Streamlit](https://img.shields.io/badge/Streamlit-1.50%2B-FF4B4B?logo=streamlit&logoColor=white)
 ![Plotly](https://img.shields.io/badge/Plotly-5.24%2B-3F4F75?logo=plotly&logoColor=white)
 ![Tests](https://img.shields.io/badge/tests-26%20passing-brightgreen)
+[![CI](https://github.com/abdulbasit-ogunrinu/Nigeria-Health-Budget-Dashboard/actions/workflows/ci.yml/badge.svg)](https://github.com/abdulbasit-ogunrinu/Nigeria-Health-Budget-Dashboard/actions/workflows/ci.yml)
 ![Data](https://img.shields.io/badge/data%20release-v1.0-C8922A)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 
@@ -229,6 +230,7 @@ toolbarMode = "minimal"
 ├── tests/
 │   ├── test_data.py           # Dataset coverage and accounting identities
 │   └── test_metrics.py        # Indicator maths
+├── .github/workflows/ci.yml   # Tests + import check on push and pull request
 └── docs/
     └── screenshots/           # README images
 ```
@@ -362,6 +364,8 @@ The suite has **26 tests** in two modules (test discovery is scoped to `tests/` 
 
 The same integrity checks are surfaced to users on the **Data and methodology** page, so a data regression is visible in the product, not just in CI.
 
+CI runs on every push to `main` and on every pull request (`.github/workflows/ci.yml`): it installs `requirements.txt`, checks that the app modules import cleanly, and runs the suite on Python 3.11 and 3.12.
+
 ## Deployment
 
 ### Streamlit Community Cloud (recommended)
@@ -422,7 +426,7 @@ docker run -p 8501:8501 nigeria-health-budget
 - [ ] Add quarterly budget-vs-actual tracking.
 - [ ] Add per-chart CSV/PNG export.
 - [ ] Add a health-specific deflator.
-- [ ] Add GitHub Actions CI to run `pytest` on every push.
+- [x] Run `pytest` on every push with GitHub Actions CI.
 - [x] Declare an open-source licence (MIT).
 
 ## Contributing
